@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Data Dashboard</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <h1>Class Data Dashboard</h1>
+
+    <select id="studentSelect"></select>
+
+    <div class="summary">
+        <div class="summary-card">
+            <h2>Total Steps</h2>
+            <p id="totalSteps">0</p>
+        </div>
+        <div class="summary-card">
+            <h2>Average Screen Time</h2>
+            <p id="averageScreenTime">0 hours</p>
+        </div>
+        <div class="summary-card">
+            <h2>Total Absences</h2>
+            <p id="totalAbsences">0</p>
+        </div>
+    </div>
+
+    <div class="chart-container">
+        <h2>Steps</h2>
+        <canvas id="steps"></canvas>
+    </div>
+
+    <div class="chart-container">
+        <h2>Screen Time</h2>
+        <canvas id="screenTime"></canvas>
+    </div>
+
+    <div class="chart-container">
+        <h2>Absences</h2>
+        <canvas id="absences"></canvas>
+    </div>
+
+    <h2 class="section-title">Most Used Apps</h2>
+    <div class="apps-container" id="appsContainer"></div>
+
+    <h2 class="section-title">Class Statistics</h2>
+
+    <div class="summary">
+        <div class="summary-card">
+            <h2>Average Steps</h2>
+            <p id="classSteps">0</p>
+        </div>
+        <div class="summary-card">
+            <h2>Average Screen Time</h2>
+            <p id="classScreenTime">0 hours</p>
+        </div>
+        <div class="summary-card">
+            <h2>Total Class Absences</h2>
+            <p id="classAbsences">0</p>
+        </div>
+    </div>
+
+    <div class="class-dashboard">
+        <div class="chart-container">
+            <h2>All Students Steps Comparison</h2>
+            <canvas id="classStepsChart"></canvas>
+        </div>
+
+        <div class="leaderboard">
+            <h2>🏆 Class Leaderboard</h2>
+            <p class="leaderboard-subtitle">Ranked by total steps</p>
+            <div id="leaderboard"></div>
+        </div>
+    </div>
+
+    <p id="error"></p>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
